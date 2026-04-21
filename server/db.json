@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "roleId": "1",
+      "hierarchyId": "1"
+    },
+    {
+      "name": "abdulrahman",
+      "email": "abdulrahman@example.com",
+      "roleId": "2",
+      "hierarchyId": "2",
+      "id": "2"
+    }
+  ],
+  "roles": [
+    {
+      "id": "1",
+      "name": "Administrator",
+      "description": "Full system access",
+      "permissionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Editor",
+      "description": "Can edit content",
+      "permissionIds": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Viewer",
+      "description": "Read-only access",
+      "permissionIds": [
+        "4"
+      ]
+    }
+  ],
+  "permissions": [
+    {
+      "id": "1",
+      "name": "manage_users",
+      "description": "Create, edit, delete users"
+    },
+    {
+      "id": "2",
+      "name": "manage_roles",
+      "description": "Create, edit, delete roles"
+    },
+    {
+      "id": "3",
+      "name": "manage_permissions",
+      "description": "Manage permissions"
+    },
+    {
+      "id": "4",
+      "name": "view_reports",
+      "description": "View reports and analytics"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "1",
+      "name": "Chief Executive Officer",
+      "parentId": null
+    },
+    {
+      "id": "2",
+      "name": "Engineering Department",
+      "parentId": "1"
+    },
+    {
+      "id": "3",
+      "name": "Sales Department",
+      "parentId": "1"
+    },
+    {
+      "id": "4",
+      "name": "Frontend Team",
+      "parentId": "2"
+    },
+    {
+      "id": "5",
+      "name": "Backend Team",
+      "parentId": "2"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
